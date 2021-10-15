@@ -1,3 +1,5 @@
 Welcome to the SPOKEsig-Workshop wiki!
 
-`pip install numpy`
+```
+pip install numpy
+```
